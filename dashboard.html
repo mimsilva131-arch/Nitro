@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+</head>
+<body style="background:#111;color:white;font-family:sans-serif;padding:20px">
+
+<h1>Dashboard</h1>
+
+<p>Visits: <span id="v"></span></p>
+
+<script>
+document.getElementById("v").innerText = localStorage.getItem("visits") || 0;
+</script>
+
+</body>
+</html>
